@@ -54,7 +54,6 @@ cd AI_Customer_Support_Chatbot
 ```bash
 python -m venv venv
 venv\Scripts\activate        # Windows
-source venv/bin/activate     # Mac/Linux
 ```
 
 **3. Install dependencies**
@@ -66,7 +65,7 @@ pip install -r requirements.txt
 
 Create a `.env` file in the project root:
 ```
-GROQ_API_KEY=your_api_key_here
+API_key=Groq_api{hidden}
 ```
 
 ---
@@ -94,8 +93,3 @@ python message_placeholder.py
 - Keeping API keys secure with `.env` and `.gitignore`
 
 ---
-
-## 👤 Author
-
-**Gyaneshwar Babbili**
-GitHub: [@Gyaneshwar116](https://github.com/Gyaneshwar116)
